@@ -46,7 +46,7 @@ dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.
 ### Behavioral
 
 - [x] [Strategy](behavioral_patterns/strategy_pattern/notes.md) - payment or discount calculation
-- [ ] Observer - stock price alerts
+- [x] [Observer](behavioral_patterns/observer_pattern/notes.md) - stock price alerts
 - [ ] Iterator - playlist
 - [ ] State - vending machine
 - [ ] Command - text editor
