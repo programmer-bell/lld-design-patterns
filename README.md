@@ -41,7 +41,7 @@ dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.
 - [x] [Composite](structural_patterns/composite_pattern/notes.md) - file system
 - [x] [Flyweight](structural_patterns/flyweight_pattern/notes.md) - text editor characters
 - [x] [Bridge](structural_patterns/bridge_pattern/notes.md) - remote control and devices
-- [ ] Null Object - logger
+- [x] [Null Object](structural_patterns/null_object_pattern/notes.md) - logger
 
 ### Behavioral
 
