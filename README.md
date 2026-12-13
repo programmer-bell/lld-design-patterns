@@ -36,7 +36,7 @@ dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.
 
 - [x] [Adapter](structural_patterns/adapter_pattern/notes.md) - third-party payment gateway
 - [x] [Decorator](structural_patterns/decorator_pattern/notes.md) - coffee order or data stream
-- [ ] Facade - home theater or order checkout
+- [x] [Facade](structural_patterns/facade_pattern/notes.md) - home theater or order checkout
 - [ ] Proxy - image/document loading
 - [ ] Composite - file system
 - [ ] Flyweight - text editor characters
