@@ -48,7 +48,7 @@ dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.
 - [x] [Strategy](behavioral_patterns/strategy_pattern/notes.md) - payment or discount calculation
 - [x] [Observer](behavioral_patterns/observer_pattern/notes.md) - stock price alerts
 - [x] [Iterator](behavioral_patterns/iterator_pattern/notes.md) - playlist
-- [ ] State - vending machine
+- [x] [State](behavioral_patterns/state_pattern/notes.md) - vending machine
 - [ ] Command - text editor
 - [ ] Visitor - shapes or tax calculation
 - [ ] Mediator - chat room
