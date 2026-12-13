@@ -40,7 +40,7 @@ dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.
 - [x] [Proxy](structural_patterns/proxy_pattern/notes.md) - image/document loading
 - [x] [Composite](structural_patterns/composite_pattern/notes.md) - file system
 - [x] [Flyweight](structural_patterns/flyweight_pattern/notes.md) - text editor characters
-- [ ] Bridge - remote control and devices
+- [x] [Bridge](structural_patterns/bridge_pattern/notes.md) - remote control and devices
 - [ ] Null Object - logger
 
 ### Behavioral
