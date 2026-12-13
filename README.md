@@ -39,7 +39,7 @@ dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.
 - [x] [Facade](structural_patterns/facade_pattern/notes.md) - home theater or order checkout
 - [x] [Proxy](structural_patterns/proxy_pattern/notes.md) - image/document loading
 - [x] [Composite](structural_patterns/composite_pattern/notes.md) - file system
-- [ ] Flyweight - text editor characters
+- [x] [Flyweight](structural_patterns/flyweight_pattern/notes.md) - text editor characters
 - [ ] Bridge - remote control and devices
 - [ ] Null Object - logger
 
