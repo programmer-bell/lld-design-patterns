@@ -38,7 +38,7 @@ dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.
 - [x] [Decorator](structural_patterns/decorator_pattern/notes.md) - coffee order or data stream
 - [x] [Facade](structural_patterns/facade_pattern/notes.md) - home theater or order checkout
 - [x] [Proxy](structural_patterns/proxy_pattern/notes.md) - image/document loading
-- [ ] Composite - file system
+- [x] [Composite](structural_patterns/composite_pattern/notes.md) - file system
 - [ ] Flyweight - text editor characters
 - [ ] Bridge - remote control and devices
 - [ ] Null Object - logger
