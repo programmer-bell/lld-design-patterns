@@ -50,7 +50,7 @@ dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.
 - [x] [Iterator](behavioral_patterns/iterator_pattern/notes.md) - playlist
 - [x] [State](behavioral_patterns/state_pattern/notes.md) - vending machine
 - [x] [Command](behavioral_patterns/command_pattern/notes.md) - text editor
-- [ ] Visitor - shapes or tax calculation
+- [x] [Visitor](behavioral_patterns/visitor_pattern/notes.md) - shapes or tax calculation
 - [ ] Mediator - chat room
 - [ ] Interpreter - boolean or arithmetic rules
 - [ ] Memento - editor snapshots
