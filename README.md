@@ -51,7 +51,7 @@ dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.
 - [x] [State](behavioral_patterns/state_pattern/notes.md) - vending machine
 - [x] [Command](behavioral_patterns/command_pattern/notes.md) - text editor
 - [x] [Visitor](behavioral_patterns/visitor_pattern/notes.md) - shapes or tax calculation
-- [ ] Mediator - chat room
+- [x] [Mediator](behavioral_patterns/mediator_pattern/notes.md) - chat room
 - [ ] Interpreter - boolean or arithmetic rules
 - [ ] Memento - editor snapshots
 - [ ] Template Method - data export pipeline
