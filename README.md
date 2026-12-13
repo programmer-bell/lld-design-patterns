@@ -29,7 +29,7 @@ dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.
 - [x] [Factory](creational_patterns/factory_pattern/notes.md) - notification sender
 - [x] [Singleton](creational_patterns/singleton_pattern/notes.md) - app configuration
 - [x] [Builder](creational_patterns/builder_pattern/notes.md) - HTTP request
-- [ ] Prototype - game enemy spawning
+- [x] [Prototype](creational_patterns/prototype_pattern/notes.md) - game enemy spawning
 - [ ] Abstract Factory - cross-platform UI kit
 
 ### Structural
