@@ -53,6 +53,6 @@ dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.
 - [x] [Visitor](behavioral_patterns/visitor_pattern/notes.md) - shapes or tax calculation
 - [x] [Mediator](behavioral_patterns/mediator_pattern/notes.md) - chat room
 - [x] [Interpreter](behavioral_patterns/interpreter_pattern/notes.md) - boolean or arithmetic rules
-- [ ] Memento - editor snapshots
+- [x] [Memento](behavioral_patterns/memento_pattern/notes.md) - editor snapshots
 - [ ] Template Method - data export pipeline
 - [ ] Chain of Responsibility - support ticket escalation
