@@ -1,1 +1,58 @@
-# lld-design-patterns
+# Low Level Design Patterns in C#
+
+A pattern-by-pattern C# learning repository for Low Level Design (LLD). Each pattern contains
+two small file-based applications:
+
+- `without_<pattern>_pattern/main.cs` - a reasonable first implementation without the pattern
+- `with_<pattern>_pattern/main.cs` - the same scenario with the pattern and its variants
+- `notes.md` - the problem, trade-offs, walkthrough, and practice questions
+
+## How to run
+
+No project or solution file is needed. Run each example from the repository root:
+
+```bash
+dotnet run --file <path-to>/main.cs
+```
+
+For example:
+
+```bash
+dotnet run --file creational_patterns/factory_pattern/without_factory_pattern/main.cs
+dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.cs
+```
+
+## Pattern checklist
+
+### Creational
+
+- [x] [Factory](creational_patterns/factory_pattern/notes.md) - notification sender
+- [ ] Singleton - app configuration
+- [ ] Builder - HTTP request
+- [ ] Prototype - game enemy spawning
+- [ ] Abstract Factory - cross-platform UI kit
+
+### Structural
+
+- [ ] Adapter - third-party payment gateway
+- [ ] Decorator - coffee order or data stream
+- [ ] Facade - home theater or order checkout
+- [ ] Proxy - image/document loading
+- [ ] Composite - file system
+- [ ] Flyweight - text editor characters
+- [ ] Bridge - remote control and devices
+- [ ] Null Object - logger
+
+### Behavioral
+
+- [ ] Strategy - payment or discount calculation
+- [ ] Observer - stock price alerts
+- [ ] Iterator - playlist
+- [ ] State - vending machine
+- [ ] Command - text editor
+- [ ] Visitor - shapes or tax calculation
+- [ ] Mediator - chat room
+- [ ] Interpreter - boolean or arithmetic rules
+- [ ] Memento - editor snapshots
+- [ ] Template Method - data export pipeline
+- [ ] Chain of Responsibility - support ticket escalation

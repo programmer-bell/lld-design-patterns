@@ -1,0 +1,11 @@
+# .NET file-app build output
+bin/
+obj/
+
+# IDE state
+.vs/
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
