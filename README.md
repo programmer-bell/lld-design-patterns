@@ -55,4 +55,4 @@ dotnet run --file creational_patterns/factory_pattern/with_factory_pattern/main.
 - [x] [Interpreter](behavioral_patterns/interpreter_pattern/notes.md) - boolean or arithmetic rules
 - [x] [Memento](behavioral_patterns/memento_pattern/notes.md) - editor snapshots
 - [x] [Template Method](behavioral_patterns/template_method_pattern/notes.md) - data export pipeline
-- [ ] Chain of Responsibility - support ticket escalation
+- [x] [Chain of Responsibility](behavioral_patterns/chain_of_responsibility_pattern/notes.md) - support ticket escalation
